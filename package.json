@@ -1,0 +1,20 @@
+{
+  "name": "astro-react-csp-repro",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "astro build",
+    "preview": "astro preview",
+    "repro": "astro build && node check-hashes.mjs dist/index.html",
+    "repro:browser": "node repro-browser.mjs"
+  },
+  "dependencies": {
+    "@astrojs/react": "7.1.9",
+    "astro": "7.4.13",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.65.1"
+  }
+}
